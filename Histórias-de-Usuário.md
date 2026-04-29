@@ -12,7 +12,7 @@
 
 ---
 
-## HU03 - Recuperação de senha
+## HU03 - Recuperação de Senha
 ### Como: familiar responsável
 ### Eu quero: recuperar o acesso à minha conta caso esqueça a senha
 ### Para que: eu não perca o acesso às informações de saúde do idoso.
@@ -33,7 +33,7 @@
 
 ---
 
-## HU06 - Consultar Exames agendados
+## HU06 - Consultar Exames Agendados
 ### Como: familiar responsável
 ### Eu quero: visualizar os exames já agendados
 ### Para que: eu saiba quando e onde eles serão realizados.
@@ -54,14 +54,14 @@
 
 ---
 
-## HU09 - Confirmar realização de exame
+## HU09 - Confirmar Realização de Exame
 ### Como: familiar responsável
 ### Eu quero: marcar um exame como realizado
 ### Para que: ele seja registrado no histórico e eu possa acompanhar os cuidados médicos do idoso.
 
 ---
 
-## HU10 - Visualizar Histórico de exames
+## HU10 - Visualizar Histórico de Exames
 ### Como: familiar responsável
 ### Eu quero: consultar exames já realizados
 ### Para que: eu possa acompanhar a evolução dos cuidados médicos do idoso e ter um registro completo dos exames realizados.
@@ -75,7 +75,7 @@
 
 ---
 
-## HU12 - Multi cadastros
+## HU12 - Multi Cadastros
 ### Como: familiar responsável
 ### Eu quero: quero cadastrar mais de um idoso na mesma conta
 ### Para que: eu possa gerenciar os exames de toda a família em um único lugar.
