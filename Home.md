@@ -37,10 +37,10 @@ O sistema permite que a **família responsável**:
 - [Histórias de Usuário](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
 - [Objetivo Específico](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
 - [Objetivo Geral](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
-- [Plano de Qualidade]https://github.com/Gabriel-Armondes/Projeto-ExameCare)
+- [Plano de Qualidade](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
 - [Regras de Negócio](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
 - [Requisitos Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
-- [Requisitos Não Funcionais] (https://github.com/Gabriel-Armondes/Projeto-ExameCare)
+- [Requisitos Não Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
 
 **Páginas em construção** (próximas a serem criadas):
 - Arquitetura do Sistema
