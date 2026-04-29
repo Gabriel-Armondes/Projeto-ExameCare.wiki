@@ -35,7 +35,7 @@ O sistema permite que a **família responsável**:
 
 - [Home](https://github.com/Gabriel-Armondes/Projeto-ExameCare/Wiki) ← Você está aqui
 - [Casos De Aceite](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Casos-De-Aceite)
-- [Histórias de Usuário](https://github.com/Gabriel-Armondes/Projeto-ExameCare/Histórias-de-Usuário)
+- [Histórias de Usuário](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Histórias-de-Usuário)
 - [Objetivo Específico](https://github.com/Gabriel-Armondes/Projeto-ExameCare/Objetivo-Específico)
 - [Objetivo Geral](https://github.com/Gabriel-Armondes/Projeto-ExameCare/Objetivo-Geral)
 - [Plano de Qualidade](https://github.com/Gabriel-Armondes/Projeto-ExameCare/Plano-de-Qualidade)
