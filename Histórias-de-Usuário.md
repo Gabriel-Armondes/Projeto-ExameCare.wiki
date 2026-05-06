@@ -73,18 +73,5 @@
 ### Eu quero: receber uma notificação antes da data do exame
 ### Para que: eu não esqueça de levar o idoso no dia e horário corretos.
 
----
-
-## HU12 - Multi Cadastros
-### Como: familiar responsável
-### Eu quero: quero cadastrar mais de um idoso na mesma conta
-### Para que: eu possa gerenciar os exames de toda a família em um único lugar.
-
----
-
-## HU13 - Logout
-### Como: familiar responsável
-### Eu quero: fazer logout da minha conta
-### Para que: eu garanta que ninguém mais tenha acesso às informações de saúde do idoso no meu dispositivo.
 
 
