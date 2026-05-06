@@ -49,8 +49,8 @@
 
 ## HU08 - Agendamento de Exame
 ### Como: familiar responsável
-### Eu quero: registrar um novo exame médico para o idoso, informando data, tipo e local
-### Para que: eu consiga organizar os cuidados médicos dele.
+### Eu quero: registrar um novo exame médico para o idoso, informando data, local, selecionando o tipo de exame e a especialidade do médico que o solicitou a partir de listas padronizadas
+### Para que: registrar um novo exame médico para o idoso, informando data, local, selecionando o tipo de exame e a especialidade do médico que o solicitou a partir de listas padronizadas.
 
 ---
 
@@ -91,7 +91,7 @@
 
 ## HU14 - Notificação
 ### Como: familiar responsável
-### Eu quero: receber uma notificação antes da data do exame
+### Eu quero: receber dois e-mails de lembrete antes da data do exame, um com 5 dias de antecedência e outro com 1 dia de antecedência, contendo as informações do exame, como data, local, tipo e especialidade do médico solicitante
 ### Para que: eu não esqueça de levar o idoso no dia e horário corretos.
 
 
