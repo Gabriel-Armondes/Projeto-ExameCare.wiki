@@ -2,7 +2,7 @@
 
 ## RNF01 – Responsividade e Suporte Mobile
 * Classificação: Não Funcional
-- Descrição: O sistema deve ser responsivo (mobile-first) e funcionar corretamente em smartphones Android e iOS nas versões mais recentes.
+- Descrição: O sistema deve ser responsivo (mobile-first) e funcionar corretamente em smartphones Android e iOS nas versões mais recentes, bem como em navegadores web modernos (Chrome, Firefox, Safari e Edge) em suas versões estáveis mais recentes.
 - Referência: Público-alvo principal (familiares de idosos).
 
 ## RNF02 – Desempenho
@@ -32,8 +32,8 @@
 
 ## RNF07 – Notificações
 * Classificação: Não Funcional
-- Descrição: O sistema deve enviar notificações push para lembrar o familiar sobre exames agendados (1 dia antes e no dia do exame).
-- Referência: Principal valor percebido pelo usuário.
+- Descrição: O sistema deve enviar notificações por e-mail para lembrar o familiar sobre exames agendados, com dois disparos automáticos: 5 dias antes e 1 dia antes da data do exame. O e-mail deve conter os dados completos do exame (data, local, tipo e especialidade). Caso o exame seja cancelado ou editado, os lembretes pendentes devem ser cancelados ou reagendados automaticamente.
+- Referência: HU14.
 
 ## RNF08 – Funcionamento Offline
 * Classificação: Não Funcional
