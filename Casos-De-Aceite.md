@@ -1,6 +1,6 @@
 Os casos de aceite estão descritos no formato **Given-When-Then** (BDD) para facilitar o desenvolvimento, os testes manuais e a validação dos requisitos.
 
-**Última atualização:** 11 de abril de 2026  
+**Última atualização:** 11 de maio de 2026  
 
 ---
 
