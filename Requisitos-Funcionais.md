@@ -72,4 +72,4 @@
 
 ---
 
-**Última atualização:** 06/05/2026
+**Última atualização:** 07 de maio de 2026.
