@@ -1,6 +1,6 @@
 Os casos de aceite estão descritos no formato **Given-When-Then** (BDD) para facilitar o desenvolvimento, os testes manuais e a validação dos requisitos.
 
-**Última atualização:** 11 de maio de 2026  
+**Última atualização:** 13 de maio de 2026  
 
 ---
 
@@ -16,9 +16,9 @@ Os casos de aceite estão descritos no formato **Given-When-Then** (BDD) para fa
   When tenta agendar um exame para uma data no passado  
   Then o sistema deve exibir mensagem de erro e impedir o agendamento.
 
-**RN03 – Um exame deve conter obrigatoriamente data, tipo de exame e local**  
+**RN03 – Um exame deve conter obrigatoriamente data, tipo de exame, especialidade e local**  
 - Given que o usuário está preenchendo o formulário de agendamento  
-  When deixa qualquer campo obrigatório (data, tipo ou local) em branco  
+  When deixa qualquer campo obrigatório (data, tipo, especialidade ou local) em branco  
   Then o sistema deve destacar os campos e impedir o salvamento.
 
 **RN04 – Um exame pode ser cancelado apenas antes da data agendada**  
@@ -107,12 +107,17 @@ Os casos de aceite estão descritos no formato **Given-When-Then** (BDD) para fa
 **RF13 – Recuperação de senha**  
 - Given que o usuário esqueceu a senha  
   When solicita recuperação informando o e-mail cadastrado  
-  Then o sistema deve enviar um link ou código para redefinição de senha.
+  Then o sistema deve enviar um link ou código para redefinição de senha. No MVP estático, deve exibir mensagem neutra simulando a solicitação.
 
 **RF14 – Confirmação de realização de exame**  
 - Given que existe um exame agendado com data igual ou anterior à atual  
   When o familiar marca o exame como "Realizado" (opcionalmente adicionando observação)  
   Then o exame deve ser movido automaticamente para o histórico e bloqueado para edições ou cancelamentos.
+
+**RF15 – Lembretes de exame**  
+- Given que existe um exame agendado para 5 ou 1 dias à frente  
+  When o familiar acessa o painel principal  
+  Then o sistema deve exibir um alerta visual simulando o e-mail de lembrete previsto.
 
 ---
 

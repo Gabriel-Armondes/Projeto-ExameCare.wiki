@@ -34,6 +34,7 @@
 * Classificação: Não Funcional
 - Descrição: O sistema deve enviar notificações por e-mail para lembrar o familiar sobre exames agendados, com dois disparos automáticos: 5 dias antes e 1 dia antes da data do exame. O e-mail deve conter os dados completos do exame (data, local, tipo e especialidade). Caso o exame seja cancelado ou editado, os lembretes pendentes devem ser cancelados ou reagendados automaticamente.
 - Referência: HU14.
+- Status no MVP: simulado por alerta visual no painel principal, pois a versão atual ainda não possui backend ou serviço real de e-mail.
 
 ## RNF08 – Funcionamento Offline
 * Classificação: Não Funcional
@@ -44,8 +45,13 @@
 * Classificação: Não Funcional
 - Descrição: Todas as ações críticas (agendamento, edição, cancelamento e marcação como realizado) devem ser registradas em logs de auditoria.
 - Referência: Rastreabilidade e compliance.
+- Status no MVP: ações críticas são registradas em estrutura local no `localStorage`.
 
 ## RNF10 – Disponibilidade
 * Classificação: Não Funcional
 - Descrição: O sistema deve manter disponibilidade mínima de 99% (exceto em manutenções planejadas).
 - Referência: Confiança no agendamento de exames médicos.
+
+---
+
+**Última atualização:** 13 de maio de 2026.

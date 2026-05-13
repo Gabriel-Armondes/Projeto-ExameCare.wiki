@@ -1,39 +1,43 @@
-#  Projeto Soluções Computacionais
+# Projeto Soluções Computacionais
 
 **Auxílio ao Cuidado Familiar Compartilhado da Saúde de Idosos (ExameCare)**
 
-Bem-vindo à Wiki oficial do projeto desenvolvido na disciplina de Soluções Computacionais!
+Bem-vindo à Wiki oficial do projeto desenvolvido na disciplina de Soluções Computacionais.
 
 ---
 
-###  Objetivo Geral
-Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os exames médicos de um idoso, possibilitando o agendamento, consulta e organização de exames de forma simples e acessível.
+### Objetivo Geral
+Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os exames médicos de idosos, possibilitando o agendamento, consulta, organização e histórico de exames de forma simples e acessível.
 
-###  Objetivo Específico
-- Permitir o cadastro do idoso e de seus responsáveis.
+### Objetivo Específico
+- Permitir o cadastro de familiares responsáveis.
+- Permitir o cadastro, edição, seleção e exclusão de idosos.
 - Possibilitar o agendamento de exames médicos.
-- Permitir a consulta de exames já agendados.
-- Armazenar informações básicas sobre os exames (data, local, tipo de exame).
+- Permitir a consulta, edição, cancelamento e confirmação de exames.
+- Armazenar data, horário, local, tipo de exame, especialidade médica e observações.
 - Facilitar o acompanhamento da rotina médica do idoso pelos familiares.
 - Organizar o histórico de exames realizados.
+- Simular lembretes de e-mail no MVP estático para 5 e 1 dias antes do exame.
 
 ---
 
-###  Principais Funcionalidades (Requisitos Funcionais)
+### Principais Funcionalidades
 
 O sistema permite que a **família responsável**:
-- Cadastre o idoso e seus responsáveis (RF01 e RF02)
-- Agende exames médicos (RF03)
-- Visualize, edite e cancele exames agendados (RF04, RF05, RF06)
-- Consulte informações detalhadas e o histórico completo de exames (RF07 e RF08)
+- Cadastre sua conta e acesse a área protegida.
+- Cadastre e gerencie múltiplos idosos.
+- Agende exames com data futura, tipo padronizado, especialidade médica, horário opcional e local.
+- Visualize, edite e cancele exames agendados conforme as regras de negócio.
+- Marque exames como realizados e consulte o histórico.
+- Veja lembretes visuais que representam os e-mails previstos nos requisitos não funcionais.
 
-**Em breve**: Front-end de Gerenciamento para clínicas/laboratórios (confirmação, cancelamento e visualização da agenda).
+**Fora do MVP atual**: front-end de gerenciamento para clínicas/laboratórios, backend real, API REST, autenticação JWT, persistência em banco e envio real de e-mails.
 
 ---
 
-###  Páginas da Wiki
+### Páginas da Wiki
 
-- [Home](https://github.com/Gabriel-Armondes/Projeto-ExameCare/Wiki) ← Você está aqui
+- [Home](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki)
 - [Casos De Aceite](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Casos-De-Aceite)
 - [Histórias de Usuário](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Histórias-de-Usuário)
 - [Objetivo Específico](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Objetivo-Específico)
@@ -42,41 +46,42 @@ O sistema permite que a **família responsável**:
 - [Regras de Negócio](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Regras-de-Negócio)
 - [Requisitos Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-Funcionais)
 - [Requisitos Não Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-Não-Funcionais)
+- [Arquitetura do Sistema](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Arquitetura-do-Sistema)
+- [Stack Tecnológica](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Stack-Tecnológica)
 
-**Páginas em construção** (próximas a serem criadas):
-- Arquitetura do Sistema
-- Stack Tecnológica 
-- Requisitos do Front-end de Gerenciamento
-- Plano de Testes
-- Diagramas (Casos de Uso, Componentes e Sequência)
-
----
-
-###  Status  do Projeto (11/04/2026)
--  Documentação completa (objetivos, regras, requisitos, histórias de usuário e plano de qualidade)
--  Histórias de Usuário e Requisitos Funcionais priorizados
--  Repositório de código em inicialização
--  Próximos passos: definir stack, criar estrutura de pastas e iniciar desenvolvimento do Back-end + Front-end do usuário
+**Páginas futuras**:
+- Requisitos do front-end de gerenciamento para clínicas/laboratórios.
+- Plano de testes automatizados.
+- Diagramas de casos de uso, componentes e sequência.
 
 ---
 
-###  Tema do Projeto (conforme enunciado da disciplina)
+### Status do Projeto (13/05/2026)
+- Documentação base criada na Wiki.
+- MVP frontend estático implementado em HTML, CSS e JavaScript.
+- Persistência local via `localStorage` para validação rápida.
+- Regras principais implementadas: autenticação simulada, data futura, campos obrigatórios, cancelamento restrito e imutabilidade de exames realizados.
+- Próximos passos: criar backend/API, trocar `localStorage` por banco relacional, implementar envio real de e-mails e testes automatizados.
+
+---
+
+### Tema do Projeto
 **Tecnologias para auxílio ao cuidado familiar compartilhado da saúde de idosos**  
-Sistema simples, focado em **uma única coisa muito bem feita**: gerenciamento compartilhado de exames médicos entre família e provedores de saúde.
+Sistema simples, focado no gerenciamento de exames médicos por familiares responsáveis.
 
-**Componentes obrigatórios** (em desenvolvimento):
-- Front-end do usuário (família)
-- Front-end de gerenciamento do serviço (clínica/laboratório)
-- Servidor (Back-end)
-- API para comunicação entre fronts e back-end
+**Componentes previstos**:
+- Front-end do usuário/família: implementado como MVP estático.
+- Front-end de gerenciamento do serviço: futuro.
+- Servidor backend: futuro.
+- API para comunicação entre front-ends e backend: futuro.
 
 ---
 
-** Grupo**  
-*(FÁBIO HUDSON BRITO MENDES,GABRIEL MATEUS ARMONDES MARQUES NAVES)*
+**Grupo**  
+Fábio Hudson Brito Mendes e Gabriel Mateus Armondes Marques Naves.
 
 **Repositório principal**: [github.com/Gabriel-Armondes/Projeto-ExameCare](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
 
 ---
 
-**Última atualização**: 29 de abril de 2026
+**Última atualização**: 13 de maio de 2026

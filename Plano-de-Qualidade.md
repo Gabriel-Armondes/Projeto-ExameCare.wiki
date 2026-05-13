@@ -1,55 +1,42 @@
 # Plano de Qualidade
 
-## 1. Atributos de Qualidade
+## 1. Atributos de qualidade
 
-Os principais atributos de qualidade considerados para o sistema são:
+Os principais atributos de qualidade considerados para o ExameCare são:
 
 - Funcionalidade
 - Usabilidade
+- Acessibilidade
 - Desempenho
 - Segurança
+- Manutenibilidade
 
-### Funcionalidade
-O sistema deve registrar e consultar corretamente datas, horário e descrição de exames.
+## 2. Metas de qualidade
 
-### Usabilidade
-O sistema deve ser fácil de usar para qualquer usuário.
-
-### Desempenho
-As operações do sistema devem ocorrer rapidamente.
-
-### Segurança
-As informações devem ser protegidas para que somente quem possua acesso as veja.
-
----
-
-## 2. Metas de Qualidade
-
-- Funcionalidade: As funcionalidades devem funcionar 100% das vezes
-- Usabilidade: registrar exames em menos de 1 minuto
-- Desempenho: tempo de resposta menor que 3 segundos
-- Segurança: dados protegidos e senhas criptografadas
-
----
+- Funcionalidade: fluxos principais de cadastro, login, idosos e exames devem funcionar sem erros conhecidos.
+- Usabilidade: o usuário deve conseguir cadastrar um idoso e agendar um exame em menos de 1 minuto.
+- Acessibilidade: a interface deve ter labels, foco visível, contraste adequado e opção de alto contraste.
+- Desempenho: ações locais do MVP devem responder em menos de 2 segundos.
+- Segurança: funcionalidades internas devem exigir sessão autenticada. Na versão futura, senhas devem ser hasheadas e dados sensíveis protegidos por HTTPS e banco seguro.
+- Manutenibilidade: regras de negócio devem estar explícitas e alinhadas com a Wiki.
 
 ## 3. Métricas
 
-A qualidade será medida através de:
+- Testes manuais dos casos de aceite.
+- Verificação sintática com `node --check app.js`.
+- Tempo médio para completar tarefas principais.
+- Conferência visual em tela desktop e mobile.
+- Revisão das regras de negócio implementadas contra a Wiki.
 
-- testes da funcionalidade
-- tempo de resposta do sistema
-- testes de usabilidade com usuários
+## 4. Ferramentas de medição
 
----
+- Navegador web.
+- Ferramentas de desenvolvedor do navegador.
+- Terminal com Node.js.
+- Checklist dos casos de aceite.
 
-## 4. Ferramentas de Medição
+## 5. Limitações do MVP
 
-- testes manuais
-- cronômetro para medir tempo de resposta
-- análise do sistema
+O MVP atual usa `localStorage`, autenticação simulada e lembretes visuais. Portanto, não substitui os controles de produção previstos: backend, hash de senhas, banco relacional, envio real de e-mails, HTTPS e logs centralizados.
 
----
-
-## 5. Métodos profissionais não aplicados
-
-Em um ambiente de testes poderiam ser realizados testes de carga com centenas de usuários simultaneamente. No entanto, devido às limitações do projeto acadêmico, esse tipo de teste não será realizado.
+**Última atualização:** 13 de maio de 2026.
