@@ -43,6 +43,7 @@ O sistema permite que a **família responsável**:
 - [Objetivo Específico](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Objetivo-Específico)
 - [Objetivo Geral](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Objetivo-Geral)
 - [Plano de Qualidade](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Plano-de-Qualidade)
+- [Plano de Testes](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Plano-de-Testes)
 - [Regras de Negócio](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Regras-de-Negócio)
 - [Requisitos Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-Funcionais)
 - [Requisitos Não Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-Não-Funcionais)
@@ -51,7 +52,6 @@ O sistema permite que a **família responsável**:
 
 **Páginas futuras**:
 - Requisitos do front-end de gerenciamento para clínicas/laboratórios.
-- Plano de testes automatizados.
 - Diagramas de casos de uso, componentes e sequência.
 
 ---
