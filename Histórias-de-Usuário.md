@@ -33,16 +33,31 @@ Como familiar responsável, eu quero alterar informações de um exame já regis
 ## HU11 - Cancelar exame
 Como familiar responsável, eu quero cancelar um exame que não será mais realizado, para que eu possa reorganizar o atendimento médico do idoso.
 
-## HU12 - Confirmar realização de exame
+## HU12 - Marcar consulta médica
+Como familiar responsável, eu quero marcar uma consulta médica para o idoso, para que eu possa cuidar da sua saúde.
+
+## HU13 - Visualizar consulta médica
+Como familiar responsável, eu quero visualizar as consultas marcadas do idoso, para que eu possa acompanhar os atendimentos médicos agendados.
+
+## HU14 - Editar informações da consulta médica
+Como familiar responsável, eu quero editar as informações de uma consulta marcada (horário, local, dia, médico), para que eu possa manter as informações atualizadas.
+
+## HU15 - Cancelar consulta médica
+Como familiar responsável, eu quero cancelar o agendamento de uma consulta marcada, para que eu possa controlar os agendamentos.
+
+## HU16 - Confirmar realização de exame
 Como familiar responsável, eu quero marcar um exame como realizado, para que ele seja registrado no histórico.
 
-## HU13 - Visualizar histórico de exames
+## HU17 - Visualizar histórico de exames
 Como familiar responsável, eu quero consultar exames já realizados, para que eu possa acompanhar a evolução dos cuidados médicos do idoso.
 
-## HU14 - Lembretes
+## HU18 - Visualizar Resultado de Exame
+Como familiar responsável, eu quero visualizar os resultados dos exames do idoso, para que eu possa acompanhar as informações médicas de forma digital.
+
+## HU19 - Lembretes
 Como familiar responsável, eu quero receber lembretes antes da data do exame, com 5 dias e 1 dia de antecedência, para que eu não esqueça de levar o idoso no dia correto.
 
-## HU15 - Logout
+## HU20 - Logout
 Como familiar responsável, eu quero encerrar minha sessão, para que os dados de saúde não fiquem acessíveis no dispositivo após o uso.
 
 **Última atualização:** 13 de maio de 2026.
