@@ -12,8 +12,13 @@ Este plano descreve os testes manuais recomendados para validar o MVP atual do E
 
 ### CT01 - Cadastro de usuário
 **Dado** que o usuário está na tela de cadastro  
-**Quando** informa nome, e-mail, senha válida, confirmação igual e aceita o consentimento  
+**Quando** informa nome, e-mail, perfil, senha forte, confirmação exatamente igual e aceita o consentimento  
 **Então** a conta deve ser criada e o painel principal deve ser exibido.
+
+### CT01.1 - Senha fraca
+**Dado** que o usuário está na tela de cadastro  
+**Quando** informa senha sem maiúscula, minúscula, número, símbolo ou 10 caracteres  
+**Então** o sistema deve bloquear o cadastro.
 
 ### CT02 - E-mail duplicado
 **Dado** que já existe uma conta cadastrada  
@@ -47,7 +52,7 @@ Este plano descreve os testes manuais recomendados para validar o MVP atual do E
 
 ### CT08 - Agendamento de exame
 **Dado** que existe um idoso cadastrado  
-**Quando** o usuário agenda exame com data futura, tipo, especialidade e local  
+**Quando** o usuário agenda exame com data futura no formato `00/00/0000`, tipo, especialidade e local  
 **Então** o exame deve ser salvo com status `Agendado`.
 
 ### CT09 - Validação de campos obrigatórios
@@ -61,8 +66,8 @@ Este plano descreve os testes manuais recomendados para validar o MVP atual do E
 **Então** o sistema deve impedir o salvamento.
 
 ### CT11 - Edição de exame agendado
-**Dado** que existe um exame `Agendado` com data futura  
-**Quando** o usuário altera os dados e salva  
+**Dado** que existe um exame `Agendado` com data futura e usuário profissional autenticado  
+**Quando** o profissional altera os dados e salva  
 **Então** o exame deve aparecer atualizado.
 
 ### CT12 - Cancelamento de exame
@@ -71,9 +76,14 @@ Este plano descreve os testes manuais recomendados para validar o MVP atual do E
 **Então** o exame deve mudar para status `Cancelado` e sair da aba de agenda.
 
 ### CT13 - Confirmação de realização
-**Dado** que existe um exame `Agendado`  
-**Quando** o usuário marca como realizado  
+**Dado** que existe um exame `Agendado` e usuário profissional autenticado  
+**Quando** o profissional marca como realizado  
 **Então** o exame deve ir para o histórico com status `Realizado`.
+
+### CT13.1 - Resultado de exame
+**Dado** que existe um exame e usuário profissional autenticado  
+**Quando** o profissional salva resumo ou arquivo de resultado  
+**Então** o resultado deve aparecer no card do exame.
 
 ### CT14 - Imutabilidade do histórico
 **Dado** que existe um exame `Realizado`  
@@ -87,11 +97,16 @@ Este plano descreve os testes manuais recomendados para validar o MVP atual do E
 
 ### CT16 - Alto contraste
 **Dado** que o usuário está autenticado  
-**Quando** aciona alto contraste  
-**Então** a interface deve alternar para uma paleta de maior contraste.
+**Quando** alterna entre modo branco e modo preto  
+**Então** a interface deve mudar entre os dois temas.
+
+### CT17 - Módulo de consultas
+**Dado** que existe uma pessoa cadastrada  
+**Quando** o usuário agenda uma consulta com data, especialidade e local  
+**Então** a consulta deve aparecer no módulo de consultas.
 
 ## Critério de aceite da entrega
 
-O MVP pode ser considerado pronto para apresentação quando todos os testes CT01 a CT16 forem executados sem falhas impeditivas.
+O MVP pode ser considerado pronto para apresentação quando todos os testes CT01 a CT17 forem executados sem falhas impeditivas.
 
 **Última atualização:** 13 de maio de 2026.

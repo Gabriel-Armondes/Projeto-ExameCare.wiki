@@ -25,11 +25,17 @@ Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os e
 
 O sistema permite que a **família responsável**:
 - Cadastre sua conta e acesse a área protegida.
+- Escolha perfil de familiar/cuidador ou profissional de saúde.
 - Cadastre e gerencie múltiplos idosos.
 - Agende exames com data futura, tipo padronizado, especialidade médica, horário opcional e local.
-- Visualize, edite e cancele exames agendados conforme as regras de negócio.
+- Use datas brasileiras no formato `00/00/0000`, com validação de data real.
+- Visualize exames por pessoa.
+- Restrinja edição, cancelamento, exclusão, confirmação e resultado de exames ao profissional.
+- Suba resultado de exames no prontuário do exame.
+- Agende e acompanhe consultas no módulo de consultas.
 - Marque exames como realizados e consulte o histórico.
 - Veja lembretes visuais que representam os e-mails previstos nos requisitos não funcionais.
+- Alterne entre modo branco e modo preto.
 
 **Fora do MVP atual**: front-end de gerenciamento para clínicas/laboratórios, backend real, API REST, autenticação JWT, persistência em banco e envio real de e-mails.
 
@@ -60,7 +66,7 @@ O sistema permite que a **família responsável**:
 - Documentação base criada na Wiki.
 - MVP frontend estático implementado em HTML, CSS e JavaScript.
 - Persistência local via `localStorage` para validação rápida.
-- Regras principais implementadas: autenticação simulada, data futura, campos obrigatórios, cancelamento restrito e imutabilidade de exames realizados.
+- Regras principais implementadas: autenticação simulada, senha forte, data futura, campos obrigatórios, permissões por perfil, cancelamento restrito e imutabilidade de exames realizados.
 - Próximos passos: criar backend/API, trocar `localStorage` por banco relacional, implementar envio real de e-mails e testes automatizados.
 
 ---

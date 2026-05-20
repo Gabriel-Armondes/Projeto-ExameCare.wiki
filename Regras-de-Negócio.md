@@ -21,6 +21,18 @@ Um exame marcado como `Realizado` não pode ser editado, cancelado ou revertido.
 ## RN07 - Unicidade de e-mail
 Cada e-mail pode estar associado a apenas uma conta de familiar responsável.
 
+## RN08 - Senha forte
+O cadastro deve exigir senha com no mínimo 10 caracteres, contendo letra maiúscula, letra minúscula, número e símbolo. A confirmação deve ser exatamente igual.
+
+## RN09 - Permissões do profissional
+Apenas usuários com perfil `Profissional de saúde` podem editar, cancelar, apagar, marcar exames como realizados e subir resultados.
+
+## RN10 - Datas reais
+Datas devem ser informadas no formato `00/00/0000` e validadas como datas reais.
+
+## RN11 - Consultas
+Consultas devem ser vinculadas a uma pessoa e conter data, especialidade e local.
+
 **Status no MVP atual:** regras implementadas no frontend com persistência em `localStorage`.
 
 **Última atualização:** 13 de maio de 2026.
