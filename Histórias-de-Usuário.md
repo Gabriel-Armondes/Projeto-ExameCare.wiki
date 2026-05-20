@@ -54,10 +54,13 @@ Como familiar responsável, eu quero consultar exames já realizados, para que e
 ## HU18 - Visualizar Resultado de Exame
 Como familiar responsável, eu quero visualizar os resultados dos exames do idoso, para que eu possa acompanhar as informações médicas de forma digital.
 
-## HU19 - Lembretes
+## HU19 - Lembretes exame
 Como familiar responsável, eu quero receber lembretes antes da data do exame, com 5 dias e 1 dia de antecedência, para que eu não esqueça de levar o idoso no dia correto.
 
-## HU20 - Logout
+## HU20 - Lembretes consulta médica
+Como familiar responsável, eu quero receber lembretes antes da data da consulta médica, com 5 dias e 1 dia de antecedência, para que eu não esqueça de levar o idoso no dia correto.
+
+## HU21 - Logout
 Como familiar responsável, eu quero encerrar minha sessão, para que os dados de saúde não fiquem acessíveis no dispositivo após o uso.
 
 **Última atualização:** 13 de maio de 2026.
