@@ -1,7 +1,7 @@
 # Histórias de Usuário
 
 ## HU01 - Cadastro de usuário
-Como familiar responsável, eu quero criar uma conta no aplicativo, para que eu possa acessar e gerenciar os exames do idoso.
+Como familiar responsável, eu quero criar uma conta no aplicativo, para que eu possa acessar e gerenciar os exames e consultas médicas do idoso.
 
 ## HU02 - Login
 Como familiar responsável, eu quero fazer login com meu e-mail e senha, para que eu possa acessar o aplicativo e gerenciar os exames do idoso.
