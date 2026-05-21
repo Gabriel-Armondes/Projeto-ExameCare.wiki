@@ -7,16 +7,19 @@ Bem-vindo à Wiki oficial do projeto desenvolvido na disciplina de Soluções Co
 ---
 
 ### Objetivo Geral
-Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os exames médicos de idosos, possibilitando o agendamento, consulta, organização e histórico de exames de forma simples e acessível.
+Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os exames e consultas médicas de idosos, possibilitando o agendamento, consulta, organização e histórico de exames e consultas de forma simples e acessível.
 
 ### Objetivo Específico
 - Permitir o cadastro de familiares responsáveis.
 - Permitir o cadastro, edição, seleção e exclusão de idosos.
 - Possibilitar o agendamento de exames médicos.
+- Possibilitar o agendamento de consultas médicas com profissionais especializados.
 - Permitir a consulta, edição, cancelamento e confirmação de exames.
-- Armazenar data, horário, local, tipo de exame, especialidade médica e observações.
+- Permitir a consulta e edição de informações da consulta, e também o cancelamento da mesma.
+- Armazenar data, horário, local, tipo de exame, especialidade médica e observações (EXAME).
+- Armazenar data, horário, local, especialidade médica, nome do médico e observações (CONSULTA MÉDICA). 
 - Facilitar o acompanhamento da rotina médica do idoso pelos familiares.
-- Organizar o histórico de exames realizados.
+- Organizar o histórico de exames e consultas realizados.
 - Simular lembretes de e-mail no MVP estático para 5 e 1 dias antes do exame.
 
 ---
