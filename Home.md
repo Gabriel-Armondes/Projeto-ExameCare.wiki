@@ -54,7 +54,6 @@ O sistema permite que a **família responsável**:
 - [Plano de Qualidade](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Plano-de-Qualidade)
 - [Plano de Testes](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Plano-de-Testes)
 - [Regras de Negócio](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Regras-de-Negócio)
-- [Requisitos Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-Funcionais)
 - [Requisitos Não Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-Não-Funcionais)
 - [Arquitetura do Sistema](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Arquitetura-do-Sistema)
 - [Stack Tecnológica](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Stack-Tecnológica)
