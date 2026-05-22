@@ -33,7 +33,7 @@ O sistema permite que a **família responsável**:
 - Agende exames com data futura, tipo padronizado, especialidade médica, horário opcional e local.
 - Use datas brasileiras no formato `00/00/0000`, com validação de data real.
 - Visualize exames por pessoa.
-- Restrinja edição, cancelamento, exclusão, confirmação e resultado de exames ao profissional.
+- Restrinja edição, cancelamento, exclusão, confirmação e resultado de exames ao familiar responsável.
 - Suba resultado de exames no prontuário do exame.
 - Agende e acompanhe consultas no módulo de consultas.
 - Marque exames como realizados e consulte o histórico.
