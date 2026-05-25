@@ -54,4 +54,4 @@
 
 ---
 
-**Última atualização:** 13 de maio de 2026.
+**Última atualização:** 25 de maio de 2026.
