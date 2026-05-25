@@ -28,17 +28,17 @@
 ## RNF06 – Autenticação e Recuperação de Acesso
 * Classificação: Não Funcional
 - Descrição: O sistema deve oferecer autenticação segura via e-mail e senha, com funcionalidade de recuperação de senha por e-mail.
-- Referência: RF09 e RF10.
+- Referência: HU02 e HU03.
 
 ## RNF07 – Notificações
 * Classificação: Não Funcional
-- Descrição: O sistema deve enviar notificações por e-mail para lembrar o familiar sobre exames agendados, com dois disparos automáticos: 5 dias antes e 1 dia antes da data do exame. O e-mail deve conter os dados completos do exame (data, local, tipo e especialidade). Caso o exame seja cancelado ou editado, os lembretes pendentes devem ser cancelados ou reagendados automaticamente.
-- Referência: HU14.
+- Descrição: O sistema deve enviar notificações por e-mail para lembrar o familiar sobre exames e consultas agendados, com dois disparos automáticos: 5 dias antes e 1 dia antes da data do exame/consulta. O e-mail deve conter os dados completos do exame/consulta. Caso o exame/consulta seja cancelado ou editado, os lembretes pendentes devem ser cancelados ou reagendados automaticamente.
+- Referência: ####.
 - Status no MVP: simulado por alerta visual no painel principal, pois a versão atual ainda não possui backend ou serviço real de e-mail.
 
 ## RNF08 – Funcionamento Offline
 * Classificação: Não Funcional
-- Descrição: O aplicativo deve permitir a visualização dos exames já sincronizados mesmo sem conexão com a internet, com sincronização automática ao reconectar.
+- Descrição: O aplicativo deve permitir a visualização dos exames/consultas já sincronizados mesmo sem conexão com a internet, com sincronização automática ao reconectar.
 - Referência: Usabilidade em locais com internet instável.
 
 ## RNF09 – Auditoria e Logs
