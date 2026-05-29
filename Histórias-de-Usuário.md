@@ -1,91 +1,91 @@
-# Historias de Usuario
+# Histórias de Usuário
 
-## HU01 - Cadastro de usuario
+## HU01 - Cadastro de usuário
 
-Como familiar responsavel, eu quero criar uma conta no aplicativo, para que eu possa acessar e gerenciar exames e consultas do idoso.
+Como familiar responsável, eu quero criar uma conta no aplicativo, para que eu possa acessar e gerenciar exames e consultas do idoso.
 
 ## HU02 - Login
 
-Como familiar responsavel, eu quero fazer login com e-mail e senha, para que eu possa acessar a area protegida.
+Como familiar responsável, eu quero fazer login com e-mail e senha, para que eu possa acessar a área protegida.
 
-## HU03 - Recuperacao de senha
+## HU03 - Recuperação de senha
 
-Como familiar responsavel, eu quero recuperar o acesso a minha conta caso esqueca a senha, para que eu nao perca acesso as informacoes de saude.
+Como familiar responsável, eu quero recuperar o acesso a minha conta caso esqueca a senha, para que eu nao perca acesso as informações de saúde.
 
 ## HU04 - Cadastro de idoso
 
-Como familiar responsavel, eu quero cadastrar os dados do idoso, para acompanhar sua rotina medica.
+Como familiar responsável, eu quero cadastrar os dados do idoso, para acompanhar sua rotina médica.
 
 ## HU05 - Consultar dados pessoais do idoso
 
-Como familiar responsavel, eu quero visualizar os dados pessoais do idoso cadastrado, para conferir se estao corretos.
+Como familiar responsável, eu quero visualizar os dados pessoais do idoso cadastrado, para conferir se estão corretos.
 
 ## HU06 - Editar dados pessoais do idoso
 
-Como familiar responsavel, eu quero editar os dados do idoso, para corrigir ou atualizar informacoes.
+Como familiar responsável, eu quero editar os dados do idoso, para corrigir ou atualizar informações.
 
 ## HU07 - Excluir idoso
 
-Como familiar responsavel, eu quero excluir um idoso cadastrado incorretamente, para manter os dados organizados.
+Como familiar responsável, eu quero excluir um idoso cadastrado incorretamente, para manter os dados organizados.
 
 ## HU08 - Agendamento de exame
 
-Como familiar responsavel, eu quero registrar um exame com data, local, tipo e especialidade, para organizar os cuidados medicos do idoso.
+Como familiar responsável, eu quero registrar um exame com data, local, tipo e especialidade, para organizar os cuidados médicos do idoso.
 
 ## HU09 - Consultar exames
 
-Como familiar responsavel, eu quero visualizar exames agendados e realizados, para acompanhar a evolucao dos cuidados.
+Como familiar responsável, eu quero visualizar exames agendados e realizados, para acompanhar a evolução dos cuidados.
 
 ## HU10 - Editar exame
 
-Como familiar responsavel, eu quero alterar informacoes de um exame, para corrigir dados quando permitido.
+Como familiar responsável, eu quero alterar informações de um exame, para corrigir dados quando permitido.
 
 ## HU11 - Cancelar exame
 
-Como familiar responsavel, eu quero cancelar um exame, para reorganizar a agenda medica.
+Como familiar responsável, eu quero cancelar um exame, para reorganizar a agenda médica.
 
 ## HU12 - Registrar resultado de exame
 
-Como familiar responsavel, eu quero registrar o resultado de um exame, para manter o historico medico digital.
+Como familiar responsável, eu quero registrar o resultado de um exame, para manter o histórico médico digital.
 
 ## HU13 - Agendar consulta
 
-Como familiar responsavel, eu quero marcar consulta medica para o idoso, para organizar atendimentos.
+Como familiar responsável, eu quero marcar consulta médica para o idoso, para organizar atendimentos.
 
 ## HU14 - Visualizar consultas
 
-Como familiar responsavel, eu quero visualizar consultas marcadas, para acompanhar a agenda medica.
+Como familiar responsável, eu quero visualizar consultas marcadas, para acompanhar a agenda médica.
 
 ## HU15 - Editar consulta
 
-Como familiar responsavel, eu quero editar informacoes de uma consulta, para manter dados atualizados.
+Como familiar responsável, eu quero editar informações de uma consulta, para manter dados atualizados.
 
 ## HU16 - Cancelar consulta
 
-Como familiar responsavel, eu quero cancelar uma consulta, para controlar os agendamentos.
+Como familiar responsável, eu quero cancelar uma consulta, para controlar os agendamentos.
 
-## HU17 - Confirmar realizacao de exame
+## HU17 - Confirmar realização de exame
 
-Como familiar responsavel, eu quero marcar um exame como realizado, para registra-lo no historico.
+Como familiar responsável, eu quero marcar um exame como realizado, para registrá-lo no histórico.
 
-## HU18 - Visualizar historico
+## HU18 - Visualizar histórico
 
-Como familiar responsavel, eu quero consultar historico de exames e consultas, para acompanhar a evolucao do cuidado.
+Como familiar responsável, eu quero consultar histórico de exames e consultas, para acompanhar a evolução do cuidado.
 
 ## HU19 - Personalizar perfil
 
-Como familiar responsavel, eu quero alterar tema, cor, tamanho da fonte e dados pessoais, para adaptar o sistema as minhas preferencias.
+Como familiar responsável, eu quero alterar tema, cor, tamanho da fonte e dados pessoais, para adaptar o sistema as minhas preferências.
 
-## HU20 - Notificacoes no painel
+## HU20 - Notificações no painel
 
-Como familiar responsavel, eu quero ver um contador de notificacoes por idoso, para identificar pendencias e proximos atendimentos.
+Como familiar responsável, eu quero ver um contador de notificações por idoso, para identificar pendências e próximos atendimentos.
 
-## HU21 - Notificacoes push
+## HU21 - Notificações push
 
-Como familiar responsavel, eu quero ativar notificacoes push no navegador, para receber avisos importantes do sistema.
+Como familiar responsável, eu quero ativar notificações push no navegador, para receber avisos importantes do sistema.
 
 ## HU22 - Logout
 
-Como familiar responsavel, eu quero encerrar minha sessao, para proteger os dados de saude no dispositivo.
+Como familiar responsável, eu quero encerrar minha sessão, para proteger os dados de saúde no dispositivo.
 
-**Ultima atualizacao:** 29 de maio de 2026.
+**Última atualização:** 29 de maio de 2026.
