@@ -1,44 +1,44 @@
-# Regras de Negocio
+# Regras de Negócio
 
 ## RN01 - Acesso restrito
 
-Apenas usuarios cadastrados e autenticados podem acessar as funcionalidades internas do sistema. Cadastro e recuperacao de senha sao excecoes.
+Apenas usuários cadastrados e autenticados podem acessar as funcionalidades internas do sistema. Cadastro e recuperação de senha sao exceções.
 
 ## RN02 - Unicidade de e-mail
 
-Cada e-mail pode estar associado a apenas uma conta de familiar responsavel.
+Cada e-mail pode estar associado a apenas uma conta de familiar responsável.
 
 ## RN03 - Consentimento LGPD
 
-O cadastro exige aceite do consentimento LGPD antes da criacao da conta.
+O cadastro exige aceite do consentimento LGPD antes da criação da conta.
 
-## RN04 - Senha minima
+## RN04 - Senha mínima
 
-A senha deve ter no minimo 8 caracteres e a confirmacao deve ser igual.
+A senha deve ter no mínimo 8 caracteres e a confirmação deve ser igual.
 
 ## RN05 - Senhas armazenadas com hash
 
-Senhas nao devem ser armazenadas em texto puro. A API usa bcrypt para salvar o hash.
+Senhas não devem ser armazenadas em texto puro. A API usa bcrypt para salvar o hash.
 
 ## RN06 - Recuperacao de senha por token
 
-A recuperacao de senha deve gerar token temporario e permitir redefinicao apenas enquanto o token estiver valido e nao utilizado.
+A recuperação de senha deve gerar token temporário e permitir redefinição apenas enquanto o token estiver válido e nao utilizado.
 
 ## RN07 - Agendamento para datas futuras
 
-Exames e consultas devem ser agendados para data atual ou futura conforme validacao da interface. Em producao, a API tambem deve reforcar essa regra.
+Exames e consultas devem ser agendados para data atual ou futura conforme validação da interface. Em produção, a API tambem deve reforçar essa regra.
 
-## RN08 - Campos obrigatorios do exame
+## RN08 - Campos obrigatórios do exame
 
-Todo exame deve conter data, local, tipo de exame e especialidade medica. Horario e observacoes podem ser opcionais conforme regra de tela.
+Todo exame deve conter data, local, tipo de exame e especialidade médica. Horário e observações podem ser opcionais conforme regra de tela.
 
-## RN09 - Campos obrigatorios da consulta
+## RN09 - Campos obrigatórios da consulta
 
-Toda consulta deve conter medico, especialidade, data, tipo de atendimento e local ou link.
+Toda consulta deve conter médico, especialidade, data, tipo de atendimento e local ou link.
 
-## RN10 - Multiplos atendimentos por idoso
+## RN10 - Múltiplos atendimentos por idoso
 
-Um idoso pode ter varios exames e consultas cadastrados, em qualquer status.
+Um idoso pode ter vários exames e consultas cadastrados, em qualquer status.
 
 ## RN11 - Status de exame
 
@@ -58,18 +58,18 @@ Uma consulta pode estar em um dos seguintes estados:
 
 ## RN13 - Resultado de exame
 
-Um exame pode receber nome de resultado, arquivo/link e resumo. O sistema deve indicar exames realizados sem resultado como pendencia de notificacao.
+Um exame pode receber nome de resultado, arquivo/link e resumo. O sistema deve indicar exames realizados sem resultado como pendência de notificação.
 
-## RN14 - Notificacoes por pessoa
+## RN14 - Notificações por pessoa
 
-O contador de notificacoes deve considerar a pessoa selecionada e contabilizar:
+O contador de notificações deve considerar a pessoa selecionada e contabilizar:
 
-- exames agendados proximos;
-- consultas agendadas proximas;
+- exames agendados próximos;
+- consultas agendadas próximas;
 - exames realizados ainda sem resultado.
 
-## RN15 - Notificacoes push
+## RN15 - Notificações push
 
-O usuario pode ativar notificacoes push no navegador. A inscricao push deve ser salva vinculada ao usuario autenticado.
+O usuário pode ativar notificações push no navegador. A inscrição push deve ser salva vinculada ao usuario autenticado.
 
-**Ultima atualizacao:** 29 de maio de 2026.
+**Última atualização:** 29 de maio de 2026.
