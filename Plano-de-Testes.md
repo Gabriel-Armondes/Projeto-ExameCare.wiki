@@ -1,15 +1,15 @@
 # Plano de Testes
 
-Este plano descreve testes manuais recomendados para validar a versao atual do ExameCare.
+Este plano descreve testes manuais recomendados para validar a versão atual do ExameCare.
 
 ## Ambiente de teste
 
 - Node.js instalado.
 - PostgreSQL rodando localmente.
 - `.env` configurado.
-- Dependencias instaladas com `npm install`.
-- Migracoes aplicadas com `npm run prisma:migrate`.
-- Aplicacao iniciada com `npm run dev`.
+- Dependências instaladas com `npm install`.
+- Migrações aplicadas com `npm run prisma:migrate`.
+- Aplicação iniciada com `npm run dev`.
 
 URLs:
 
@@ -20,86 +20,82 @@ API: http://localhost:3000/api
 
 ## Checklist principal
 
-### CT01 - Cadastro de usuario
+### CT01 - Cadastro de usuário
 
-**Dado** que o usuario esta na tela de cadastro  
-**Quando** informa nome, e-mail, senha com no minimo 8 caracteres, confirmacao igual e aceita a LGPD  
-**Entao** a conta deve ser criada e o painel deve ser exibido.
+**Dado** que o usuário está na tela de cadastro  
+**Quando** informa nome, e-mail, senha com no mínimo 8 caracteres, confirmação igual e aceita a LGPD  
+**Então** a conta deve ser criada e o painel deve ser exibido.
 
 ### CT02 - E-mail duplicado
 
-**Dado** que ja existe uma conta cadastrada  
-**Quando** o usuario tenta criar nova conta com o mesmo e-mail  
-**Entao** a API deve bloquear o cadastro.
+**Dado** que já existe uma conta cadastrada  
+**Quando** o usuário tenta criar nova conta com o mesmo e-mail  
+**Então** a API deve bloquear o cadastro.
 
 ### CT03 - Login
 
 **Dado** que existe uma conta cadastrada  
-**Quando** o usuario informa e-mail e senha corretos  
-**Entao** o sistema deve autenticar e abrir o painel.
+**Quando** o usuário informa e-mail e senha corretos  
+**Então** o sistema deve autenticar e abrir o painel.
 
 ### CT04 - Logout
 
-**Dado** que o usuario esta autenticado  
+**Dado** que o usuário está autenticado  
 **Quando** aciona Sair  
-**Entao** a sessao deve ser encerrada e a tela de login deve aparecer.
+**Então** a sessão deve ser encerrada e a tela de login deve aparecer.
 
-### CT05 - Recuperacao de senha
+### CT05 - Recuperação de senha
 
 **Dado** que existe uma conta cadastrada  
-**Quando** o usuario solicita recuperacao de senha  
-**Entao** a API deve gerar um link de redefinicao por e-mail ou imprimir o link no terminal quando SMTP nao estiver configurado.
+**Quando** o usuário solicita recuperação de senha  
+**Então** a API deve gerar um link de redefinição por e-mail ou imprimir o link no terminal quando SMTP não estiver configurado.
 
-### CT06 - Redefinicao de senha
+### CT06 - Redefinição de senha
 
-**Dado** que o usuario acessou um link com `resetToken` valido  
-**Quando** informa nova senha e confirmacao igual  
-**Entao** a senha deve ser alterada e o usuario deve conseguir entrar com a nova senha.
+**Dado** que o usuário acessou um link com `resetToken` válido  
+**Quando** informa nova senha e confirmação igual  
+**Então** a senha deve ser alterada e o usuário deve conseguir entrar com a nova senha.
 
 ### CT07 - Cadastro de idoso
 
-**Dado** que o usuario esta autenticado  
+**Dado** que o usuário esta autenticado  
 **Quando** cadastra um idoso com nome e data de nascimento  
-**Entao** o idoso deve aparecer na lista lateral.
+**Então** o idoso deve aparecer na lista lateral.
 
 ### CT08 - Agendamento de exame
 
 **Dado** que existe um idoso selecionado  
-**Quando** o usuario agenda exame com data, tipo, especialidade e local  
-**Entao** o exame deve aparecer em exames e resultados.
+**Quando** o usuário agenda exame com data, tipo, especialidade e local  
+**Então** o exame deve aparecer em exames e resultados.
 
 ### CT09 - Resultado de exame
 
 **Dado** que existe um exame  
-**Quando** o usuario preenche nome/resumo do resultado  
-**Entao** o contador de resultados deve ser atualizado.
+**Quando** o usuário preenche nome/resumo do resultado  
+**Então** o contador de resultados deve ser atualizado.
 
 ### CT10 - Consulta
 
 **Dado** que existe um idoso selecionado  
-**Quando** o usuario cria consulta com medico, especialidade, data, tipo e local  
-**Entao** a consulta deve aparecer no modulo Consultas.
+**Quando** o usuário cria consulta com médico, especialidade, data, tipo e local  
+**Então** a consulta deve aparecer no modulo Consultas.
 
 ### CT11 - Perfil
 
-**Dado** que o usuario esta autenticado  
+**Dado** que o usuário está autenticado  
 **Quando** altera tema, cor, fonte, telefone, cidade ou foto  
-**Entao** as preferencias devem ser refletidas na interface.
+**Então** as preferências devem ser refletidas na interface.
 
-### CT12 - Contador de notificacoes
+### CT12 - Contador de notificações
 
-**Dado** que existe exame/consulta proximo ou exame realizado sem resultado  
-**Quando** o painel e exibido  
-**Entao** o card Notificacoes deve mostrar um numero calculado para a pessoa selecionada.
+**Dado** que existe exame/consulta próximo ou exame realizado sem resultado  
+**Quando** o painel é exibido  
+**Então** o card Notificações deve mostrar um número calculado para a pessoa selecionada.
 
-### CT13 - Ativar notificacoes push
+### CT13 - Ativar notificações push
 
-**Dado** que `VITE_VAPID_PUBLIC_KEY`, `VAPID_PUBLIC_KEY` e `VAPID_PRIVATE_KEY` estao configuradas  
-**Quando** o usuario clica em Ativar notificacoes e permite no navegador  
-**Entao** a inscricao deve ser enviada para a API e uma notificacao de teste deve ser disparada.
+**Dado** que `VITE_VAPID_PUBLIC_KEY`, `VAPID_PUBLIC_KEY` e `VAPID_PRIVATE_KEY` estão configuradas  
+**Quando** o usuário clica em Ativar notificações e permite no navegador  
+**Então** a inscrição deve ser enviada para a API e uma notificação de teste deve ser disparada.
 
-## Criterio de aceite
-
-A entrega pode ser considerada pronta para apresentacao quando CT01 a CT13 passarem sem falhas impeditivas.
-
-**Ultima atualizacao:** 29 de maio de 2026.
+**Última atualização:** 29 de maio de 2026.
