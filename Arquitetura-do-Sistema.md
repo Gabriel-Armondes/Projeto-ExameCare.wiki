@@ -1,44 +1,106 @@
 # Arquitetura do Sistema
 
-## Arquitetura do MVP atual
+## Visao geral
 
-A versão implementada no repositório principal é um MVP frontend estático, executado diretamente no navegador.
+O ExameCare usa uma arquitetura em camadas, com front-end React/Vite, API REST em NestJS e persistencia relacional via Prisma.
 
-Componentes atuais:
-- `index.html`: ponto de entrada da aplicação.
-- `styles.css`: camada visual responsiva e regras de acessibilidade.
-- `app.js`: regras de negócio, renderização da interface, autenticação simulada, persistência local e auditoria local.
-- `localStorage`: armazenamento temporário de usuários, idosos, exames e logs.
-- `sessionStorage`: controle de sessão local.
+```text
+Navegador
+  |
+  | React + Vite
+  |
+API REST NestJS
+  |
+Prisma ORM
+  |
+PostgreSQL / MySQL
+```
 
-## Fluxo principal
+## Componentes atuais
 
-1. O familiar cria uma conta e aceita o consentimento de uso local dos dados.
-2. O familiar acessa o painel autenticado.
-3. O familiar cadastra um ou mais idosos.
-4. O familiar agenda exames com data futura, tipo, especialidade e local.
-5. O sistema permite edição/cancelamento apenas quando as regras de negócio permitem.
-6. O familiar marca exames como realizados.
-7. Exames realizados passam para o histórico e ficam imutáveis.
+### Front-end
 
-## Arquitetura futura prevista
+Diretorio:
 
-A evolução prevista pelos documentos do projeto é uma arquitetura em camadas:
+```text
+apps/web
+```
 
-- Front-end família: React + Vite.
-- Front-end gerenciamento: futuro módulo para clínicas/laboratórios.
-- Backend: API REST centralizada.
-- Banco relacional: PostgreSQL ou MySQL.
-- ORM: Prisma.
-- Segurança: HTTPS, hash de senha, autenticação JWT e autorização por perfil.
-- Notificações: serviço real de e-mail ou push.
+Responsabilidades:
 
-## Limitações conhecidas do MVP
+- Renderizar telas de login, cadastro e recuperacao de senha.
+- Exibir painel de exames, resultados, consultas, idosos e perfil.
+- Permitir personalizacao de perfil.
+- Registrar service worker para notificacoes push.
+- Enviar inscricao push para a API.
+- Exibir contador de notificacoes por pessoa selecionada.
 
-- Não há backend real.
-- Não há envio real de e-mails.
-- Senhas ficam apenas no armazenamento local do navegador, sem hash.
-- Dados persistem somente no navegador usado.
-- A recuperação de senha é simulada.
+### API REST
 
-**Última atualização:** 13 de maio de 2026.
+Diretorio:
+
+```text
+apps/api
+```
+
+Responsabilidades:
+
+- Cadastro e login de usuarios.
+- Hash de senha com bcrypt.
+- Emissao de JWT.
+- Recuperacao de senha por token.
+- CRUD base de pacientes, exames e consultas.
+- Upload/logica de resultado de exame.
+- Registro e teste de notificacoes push.
+
+### Banco relacional
+
+Diretorio:
+
+```text
+prisma
+```
+
+Principais entidades:
+
+- `User`
+- `Patient`
+- `Exam`
+- `Consultation`
+- `PushSubscription`
+- `AuthToken`
+
+## Fluxo de autenticacao
+
+1. O familiar cria uma conta e aceita o consentimento LGPD.
+2. A API salva a senha com hash bcrypt.
+3. A API retorna um JWT.
+4. O front-end salva a sessao localmente.
+5. Rotas protegidas usam `Authorization: Bearer <token>`.
+
+## Fluxo de recuperacao de senha
+
+1. O usuario informa o e-mail.
+2. A API cria um token temporario.
+3. A API envia e-mail via SMTP ou imprime o link no terminal quando SMTP nao esta configurado.
+4. O usuario acessa o link `?resetToken=...`.
+5. O front-end exibe a tela de nova senha.
+6. A API troca a senha e invalida o token.
+
+## Fluxo de notificacoes push
+
+1. O usuario clica em ativar notificacoes.
+2. O navegador solicita permissao.
+3. O service worker e registrado.
+4. O navegador cria uma inscricao push usando `VITE_VAPID_PUBLIC_KEY`.
+5. A inscricao e enviada para `/api/notifications/subscribe`.
+6. A API salva a inscricao e pode enviar notificacoes via Web Push.
+
+## Limitacoes atuais
+
+- Algumas telas ainda usam dados demonstrativos locais para pacientes, exames e consultas.
+- Nao ha Swagger/OpenAPI configurado.
+- Nao ha jobs agendados para envio automatico de lembretes em 5 dias e 1 dia.
+- Nao ha modulo separado para clinicas/laboratorios.
+
+**Ultima atualizacao:** 29 de maio de 2026.

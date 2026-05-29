@@ -1,38 +1,75 @@
-# Regras de Negócio
+# Regras de Negocio
 
 ## RN01 - Acesso restrito
-Apenas usuários cadastrados e autenticados podem acessar as funcionalidades do sistema. Cadastro e recuperação de senha são exceções.
 
-## RN02 - Agendamento para datas futuras
-Um exame ou uma consulta só poderão ser agendado ou editado para uma data futura.
+Apenas usuarios cadastrados e autenticados podem acessar as funcionalidades internas do sistema. Cadastro e recuperacao de senha sao excecoes.
 
-## RN03 - Campos obrigatórios do exame
-Todo exame deve conter data, local, hora, tipo de exame e especialidade médica solicitante. As observações são opcionais.
+## RN02 - Unicidade de e-mail
 
-## RN04 - Campos obrigatórios da consulta
-Toda consulta deve conter data, local, hora, especialidade médica e nome do médico. As observações são opcionais.
+Cada e-mail pode estar associado a apenas uma conta de familiar responsavel.
 
-## RN05 - Cancelamento antes da data agendada
-Um exame ou uma consulta pode ser cancelado apenas antes da data agendada e enquanto estiver com status `Agendado`.
+## RN03 - Consentimento LGPD
 
-## RN06 - Múltiplos atendimentos por idoso
-Um idoso pode ter vários exames e consultas cadastrados, em qualquer status.
+O cadastro exige aceite do consentimento LGPD antes da criacao da conta.
 
-## RN07 - Imutabilidade de exames realizados
-Um exame marcado como `Realizado` não pode ser editado, cancelado ou revertido.
+## RN04 - Senha minima
 
-## RN08 - Imutabilidade de consultas médicas feitas
-Uma consulta marcada como `feita` não pode ser editada, cancelada ou revertida.
+A senha deve ter no minimo 8 caracteres e a confirmacao deve ser igual.
 
-## RN09 - Unicidade de e-mail
-Cada e-mail pode estar associado a apenas uma conta de familiar responsável.
+## RN05 - Senhas armazenadas com hash
 
-## RN10 - Senha forte
-O cadastro deve exigir senha com no mínimo 10 caracteres, contendo letra maiúscula, letra minúscula, número e símbolo. A confirmação deve ser exatamente igual.
+Senhas nao devem ser armazenadas em texto puro. A API usa bcrypt para salvar o hash.
 
-## RN11 - Datas reais
-Datas devem ser informadas no formato `00/00/0000` e validadas como datas reais.
+## RN06 - Recuperacao de senha por token
 
-**Status no MVP atual:** regras implementadas no frontend com persistência em `localStorage`.
+A recuperacao de senha deve gerar token temporario e permitir redefinicao apenas enquanto o token estiver valido e nao utilizado.
 
-**Última atualização:** 13 de maio de 2026.
+## RN07 - Agendamento para datas futuras
+
+Exames e consultas devem ser agendados para data atual ou futura conforme validacao da interface. Em producao, a API tambem deve reforcar essa regra.
+
+## RN08 - Campos obrigatorios do exame
+
+Todo exame deve conter data, local, tipo de exame e especialidade medica. Horario e observacoes podem ser opcionais conforme regra de tela.
+
+## RN09 - Campos obrigatorios da consulta
+
+Toda consulta deve conter medico, especialidade, data, tipo de atendimento e local ou link.
+
+## RN10 - Multiplos atendimentos por idoso
+
+Um idoso pode ter varios exames e consultas cadastrados, em qualquer status.
+
+## RN11 - Status de exame
+
+Um exame pode estar em um dos seguintes estados:
+
+- `Agendado`
+- `Realizado`
+- `Cancelado`
+
+## RN12 - Status de consulta
+
+Uma consulta pode estar em um dos seguintes estados:
+
+- `Agendada`
+- `Realizada`
+- `Cancelada`
+
+## RN13 - Resultado de exame
+
+Um exame pode receber nome de resultado, arquivo/link e resumo. O sistema deve indicar exames realizados sem resultado como pendencia de notificacao.
+
+## RN14 - Notificacoes por pessoa
+
+O contador de notificacoes deve considerar a pessoa selecionada e contabilizar:
+
+- exames agendados proximos;
+- consultas agendadas proximas;
+- exames realizados ainda sem resultado.
+
+## RN15 - Notificacoes push
+
+O usuario pode ativar notificacoes push no navegador. A inscricao push deve ser salva vinculada ao usuario autenticado.
+
+**Ultima atualizacao:** 29 de maio de 2026.

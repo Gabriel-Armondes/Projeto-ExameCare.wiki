@@ -1,94 +1,106 @@
-# Projeto Soluções Computacionais
+# Projeto Solucoes Computacionais
 
-**Auxílio ao Cuidado Familiar Compartilhado da Saúde de Idosos (ExameCare)**
+**Auxilio ao Cuidado Familiar Compartilhado da Saude de Idosos (ExameCare)**
 
-Bem-vindo à Wiki oficial do projeto desenvolvido na disciplina de Soluções Computacionais.
-
----
-
-### Objetivo Geral
-Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os exames e consultas médicas de idosos, possibilitando o agendamento, consulta, organização e histórico de exames e consultas de forma simples e acessível.
-
-### Objetivo Específico
-- Permitir o cadastro de familiares responsáveis.
-- Permitir o cadastro, edição, seleção e exclusão de idosos.
-- Possibilitar o agendamento de exames médicos.
-- Possibilitar o agendamento de consultas médicas com profissionais especializados.
-- Permitir a consulta, edição, cancelamento e confirmação de exames.
-- Permitir a consulta e edição de informações da consulta, e também o cancelamento da mesma.
-- Armazenar data, horário, local, tipo de exame, especialidade médica e observações (EXAME).
-- Armazenar data, horário, local, especialidade médica, nome do médico e observações (CONSULTA MÉDICA). 
-- Facilitar o acompanhamento da rotina médica do idoso pelos familiares.
-- Organizar o histórico de exames e consultas realizados.
-- Simular lembretes de e-mail no MVP estático para 5 e 1 dias antes do exame.
+Bem-vindo a Wiki oficial do ExameCare.
 
 ---
 
-### Principais Funcionalidades
+## Objetivo Geral
 
-O sistema permite que a **família responsável**:
-- Cadastre sua conta e acesse a área protegida.
-- Escolha perfil de familiar/cuidador ou profissional de saúde.
-- Cadastre e gerencie múltiplos idosos.
-- Agende exames com data futura, tipo padronizado, especialidade médica, horário opcional e local.
-- Use datas brasileiras no formato `00/00/0000`, com validação de data real.
-- Visualize exames por pessoa.
-- Restrinja edição, cancelamento, exclusão, confirmação e resultado de exames ao familiar responsável.
-- Suba resultado de exames no prontuário do exame.
-- Agende e acompanhe consultas no módulo de consultas.
-- Marque exames como realizados e consulte o histórico.
-- Veja lembretes visuais que representam os e-mails previstos nos requisitos não funcionais.
-- Alterne entre modo branco e modo preto.
+Desenvolver uma aplicacao web que permita aos familiares gerenciar exames, resultados e consultas medicas de idosos, com organizacao, historico, autenticacao segura e notificacoes.
 
-**Fora do MVP atual**: front-end de gerenciamento para clínicas/laboratórios, backend real, API REST, autenticação JWT, persistência em banco e envio real de e-mails.
+## Objetivos Especificos
+
+- Permitir cadastro e login de familiares responsaveis.
+- Permitir recuperacao de senha por e-mail.
+- Permitir cadastro, edicao, selecao e exclusao de idosos.
+- Possibilitar agendamento e acompanhamento de exames.
+- Possibilitar registro de resultados de exames.
+- Possibilitar agendamento e acompanhamento de consultas medicas.
+- Organizar historico de exames e consultas.
+- Disponibilizar perfil personalizavel.
+- Enviar notificacoes push reais no navegador.
+- Usar API REST e banco relacional para evolucao do produto.
 
 ---
 
-### Páginas da Wiki
+## Principais Funcionalidades
+
+O sistema permite que a familia responsavel:
+
+- Crie conta e acesse area protegida.
+- Recupere senha por link enviado ao e-mail cadastrado.
+- Cadastre e gerencie idosos.
+- Agende exames com data, horario, local, tipo, especialidade e observacoes.
+- Registre resultado de exames.
+- Agende consultas com medico, especialidade, data, horario, local e motivo.
+- Acompanhe indicadores do idoso selecionado.
+- Veja contador de notificacoes por pessoa.
+- Ative notificacoes push no navegador.
+- Personalize nome, telefone, cidade, foto, tema, cor principal, tamanho da fonte e canal de notificacao.
+
+---
+
+## Stack Atual
+
+- Front-end: React + Vite.
+- Back-end: NestJS.
+- API: REST JSON.
+- ORM: Prisma.
+- Banco: PostgreSQL por padrao, com possibilidade de MySQL.
+- Autenticacao: JWT.
+- Senhas: bcrypt.
+- Recuperacao de senha: token temporario e e-mail.
+- Notificacoes: Web Push com VAPID.
+
+---
+
+## Estrutura do Repositorio
+
+```text
+apps/
+  api/      API REST NestJS
+  web/      Front-end React/Vite
+prisma/     Schema e migracoes do banco
+```
+
+Arquivos antigos da raiz (`index.html`, `styles.css`, `app.js`) pertencem ao MVP estatico inicial. A versao atual em uso fica em `apps/web` e `apps/api`.
+
+---
+
+## Paginas da Wiki
 
 - [Home](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki)
-- [Histórias de Usuário](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Histórias-de-Usuário)
-- [Objetivo Específico](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Objetivo-Específico)
+- [Historias de Usuario](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio)
+- [Objetivo Especifico](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Objetivo-Espec%C3%ADfico)
 - [Objetivo Geral](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Objetivo-Geral)
 - [Plano de Qualidade](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Plano-de-Qualidade)
 - [Plano de Testes](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Plano-de-Testes)
-- [Regras de Negócio](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Regras-de-Negócio)
-- [Requisitos Não Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-Não-Funcionais)
+- [Regras de Negocio](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Regras-de-Neg%C3%B3cio)
+- [Requisitos Nao Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-N%C3%A3o-Funcionais)
 - [Arquitetura do Sistema](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Arquitetura-do-Sistema)
-- [Stack Tecnológica](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Stack-Tecnológica)
-
-**Páginas futuras**:
-- Requisitos do front-end de gerenciamento para clínicas/laboratórios.
-- Diagramas de casos de uso, componentes e sequência.
+- [Stack Tecnologica](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Stack-Tecnol%C3%B3gica)
 
 ---
 
-### Status do Projeto (13/05/2026)
-- Documentação base criada na Wiki.
-- MVP frontend estático implementado em HTML, CSS e JavaScript.
-- Persistência local via `localStorage` para validação rápida.
-- Regras principais implementadas: autenticação simulada, senha forte, data futura, campos obrigatórios, permissões por perfil, cancelamento restrito e imutabilidade de exames realizados.
-- Próximos passos: criar backend/API, trocar `localStorage` por banco relacional, implementar envio real de e-mails e testes automatizados.
+## Status do Projeto
 
----
+Status em 29/05/2026:
 
-### Tema do Projeto
-**Tecnologias para auxílio ao cuidado familiar compartilhado da saúde de idosos**  
-Sistema simples, focado no gerenciamento de exames médicos por familiares responsáveis.
-
-**Componentes previstos**:
-- Front-end do usuário/família: implementado como MVP estático.
-- Front-end de gerenciamento do serviço: futuro.
-- Servidor backend: futuro.
-- API para comunicação entre front-ends e backend: futuro.
+- Front-end React/Vite implementado.
+- API NestJS implementada.
+- Prisma e PostgreSQL configurados.
+- Cadastro, login e recuperacao de senha disponiveis.
+- Modulos de idosos, exames, resultados, consultas e perfil disponiveis.
+- Notificacoes push com VAPID configuradas.
+- Wiki atualizada para refletir a arquitetura atual.
 
 ---
 
 **Grupo**  
-Fábio Hudson Brito Mendes e Gabriel Mateus Armondes Marques Naves.
+Fabio Hudson Brito Mendes e Gabriel Mateus Armondes Marques Naves.
 
-**Repositório principal**: [github.com/Gabriel-Armondes/Projeto-ExameCare](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
+**Repositorio principal**: [github.com/Gabriel-Armondes/Projeto-ExameCare](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
 
----
-
-**Última atualização**: 13 de maio de 2026
+**Ultima atualizacao:** 29 de maio de 2026.

@@ -1,112 +1,105 @@
 # Plano de Testes
 
-Este plano descreve os testes manuais recomendados para validar o MVP atual do ExameCare.
+Este plano descreve testes manuais recomendados para validar a versao atual do ExameCare.
 
 ## Ambiente de teste
 
-- Navegador moderno: Chrome, Edge, Firefox ou Safari.
-- Execução direta por `index.html` ou servidor local com `python -m http.server 5173`.
-- Dados armazenados no navegador via `localStorage`.
+- Node.js instalado.
+- PostgreSQL rodando localmente.
+- `.env` configurado.
+- Dependencias instaladas com `npm install`.
+- Migracoes aplicadas com `npm run prisma:migrate`.
+- Aplicacao iniciada com `npm run dev`.
+
+URLs:
+
+```text
+Front-end: http://localhost:5173
+API: http://localhost:3000/api
+```
 
 ## Checklist principal
 
-### CT01 - Cadastro de usuário
-**Dado** que o usuário está na tela de cadastro  
-**Quando** informa nome, e-mail, perfil, senha forte, confirmação exatamente igual e aceita o consentimento  
-**Então** a conta deve ser criada e o painel principal deve ser exibido.
+### CT01 - Cadastro de usuario
 
-### CT01.1 - Senha fraca
-**Dado** que o usuário está na tela de cadastro  
-**Quando** informa senha sem maiúscula, minúscula, número, símbolo ou 10 caracteres  
-**Então** o sistema deve bloquear o cadastro.
+**Dado** que o usuario esta na tela de cadastro  
+**Quando** informa nome, e-mail, senha com no minimo 8 caracteres, confirmacao igual e aceita a LGPD  
+**Entao** a conta deve ser criada e o painel deve ser exibido.
 
 ### CT02 - E-mail duplicado
-**Dado** que já existe uma conta cadastrada  
-**Quando** o usuário tenta criar nova conta com o mesmo e-mail  
-**Então** o sistema deve impedir o cadastro e exibir mensagem de erro.
+
+**Dado** que ja existe uma conta cadastrada  
+**Quando** o usuario tenta criar nova conta com o mesmo e-mail  
+**Entao** a API deve bloquear o cadastro.
 
 ### CT03 - Login
+
 **Dado** que existe uma conta cadastrada  
-**Quando** o usuário informa e-mail e senha corretos  
-**Então** o sistema deve autenticar e abrir o painel.
+**Quando** o usuario informa e-mail e senha corretos  
+**Entao** o sistema deve autenticar e abrir o painel.
 
 ### CT04 - Logout
-**Dado** que o usuário está autenticado  
-**Quando** aciona a opção de sair  
-**Então** a sessão deve ser encerrada e a tela de login deve aparecer.
 
-### CT05 - Cadastro de idoso
-**Dado** que o usuário está autenticado  
+**Dado** que o usuario esta autenticado  
+**Quando** aciona Sair  
+**Entao** a sessao deve ser encerrada e a tela de login deve aparecer.
+
+### CT05 - Recuperacao de senha
+
+**Dado** que existe uma conta cadastrada  
+**Quando** o usuario solicita recuperacao de senha  
+**Entao** a API deve gerar um link de redefinicao por e-mail ou imprimir o link no terminal quando SMTP nao estiver configurado.
+
+### CT06 - Redefinicao de senha
+
+**Dado** que o usuario acessou um link com `resetToken` valido  
+**Quando** informa nova senha e confirmacao igual  
+**Entao** a senha deve ser alterada e o usuario deve conseguir entrar com a nova senha.
+
+### CT07 - Cadastro de idoso
+
+**Dado** que o usuario esta autenticado  
 **Quando** cadastra um idoso com nome e data de nascimento  
-**Então** o idoso deve aparecer na lista lateral.
-
-### CT06 - Edição de idoso
-**Dado** que existe um idoso cadastrado  
-**Quando** o usuário edita nome, data ou CPF  
-**Então** os dados atualizados devem aparecer no painel.
-
-### CT07 - Exclusão de idoso
-**Dado** que existe um idoso cadastrado  
-**Quando** o usuário confirma a exclusão  
-**Então** o idoso e seus exames vinculados devem ser removidos.
+**Entao** o idoso deve aparecer na lista lateral.
 
 ### CT08 - Agendamento de exame
-**Dado** que existe um idoso cadastrado  
-**Quando** o usuário agenda exame com data futura no formato `00/00/0000`, tipo, especialidade e local  
-**Então** o exame deve ser salvo com status `Agendado`.
 
-### CT09 - Validação de campos obrigatórios
-**Dado** que o usuário está agendando um exame  
-**Quando** deixa data, tipo, especialidade ou local em branco  
-**Então** o sistema deve impedir o salvamento.
+**Dado** que existe um idoso selecionado  
+**Quando** o usuario agenda exame com data, tipo, especialidade e local  
+**Entao** o exame deve aparecer em exames e resultados.
 
-### CT10 - Validação de data futura
-**Dado** que o usuário está agendando ou editando um exame  
-**Quando** escolhe data igual ou anterior à data atual  
-**Então** o sistema deve impedir o salvamento.
+### CT09 - Resultado de exame
 
-### CT11 - Edição de exame agendado
-**Dado** que existe um exame `Agendado` com data futura e usuário profissional autenticado  
-**Quando** o profissional altera os dados e salva  
-**Então** o exame deve aparecer atualizado.
+**Dado** que existe um exame  
+**Quando** o usuario preenche nome/resumo do resultado  
+**Entao** o contador de resultados deve ser atualizado.
 
-### CT12 - Cancelamento de exame
-**Dado** que existe um exame `Agendado` com data futura  
-**Quando** o usuário confirma o cancelamento  
-**Então** o exame deve mudar para status `Cancelado` e sair da aba de agenda.
+### CT10 - Consulta
 
-### CT13 - Confirmação de realização
-**Dado** que existe um exame `Agendado` e usuário profissional autenticado  
-**Quando** o profissional marca como realizado  
-**Então** o exame deve ir para o histórico com status `Realizado`.
+**Dado** que existe um idoso selecionado  
+**Quando** o usuario cria consulta com medico, especialidade, data, tipo e local  
+**Entao** a consulta deve aparecer no modulo Consultas.
 
-### CT13.1 - Resultado de exame
-**Dado** que existe um exame e usuário profissional autenticado  
-**Quando** o profissional salva resumo ou arquivo de resultado  
-**Então** o resultado deve aparecer no card do exame.
+### CT11 - Perfil
 
-### CT14 - Imutabilidade do histórico
-**Dado** que existe um exame `Realizado`  
-**Quando** o usuário visualiza o histórico  
-**Então** as ações de editar e cancelar devem estar indisponíveis.
+**Dado** que o usuario esta autenticado  
+**Quando** altera tema, cor, fonte, telefone, cidade ou foto  
+**Entao** as preferencias devem ser refletidas na interface.
 
-### CT15 - Lembretes
-**Dado** que existe um exame agendado para 5 ou 1 dias à frente  
-**Quando** o usuário acessa o painel  
-**Então** o sistema deve exibir alerta visual simulando o e-mail de lembrete.
+### CT12 - Contador de notificacoes
 
-### CT16 - Alto contraste
-**Dado** que o usuário está autenticado  
-**Quando** alterna entre modo branco e modo preto  
-**Então** a interface deve mudar entre os dois temas.
+**Dado** que existe exame/consulta proximo ou exame realizado sem resultado  
+**Quando** o painel e exibido  
+**Entao** o card Notificacoes deve mostrar um numero calculado para a pessoa selecionada.
 
-### CT17 - Módulo de consultas
-**Dado** que existe uma pessoa cadastrada  
-**Quando** o usuário agenda uma consulta com data, especialidade e local  
-**Então** a consulta deve aparecer no módulo de consultas.
+### CT13 - Ativar notificacoes push
 
-## Critério de aceite da entrega
+**Dado** que `VITE_VAPID_PUBLIC_KEY`, `VAPID_PUBLIC_KEY` e `VAPID_PRIVATE_KEY` estao configuradas  
+**Quando** o usuario clica em Ativar notificacoes e permite no navegador  
+**Entao** a inscricao deve ser enviada para a API e uma notificacao de teste deve ser disparada.
 
-O MVP pode ser considerado pronto para apresentação quando todos os testes CT01 a CT17 forem executados sem falhas impeditivas.
+## Criterio de aceite
 
-**Última atualização:** 13 de maio de 2026.
+A entrega pode ser considerada pronta para apresentacao quando CT01 a CT13 passarem sem falhas impeditivas.
+
+**Ultima atualizacao:** 29 de maio de 2026.
