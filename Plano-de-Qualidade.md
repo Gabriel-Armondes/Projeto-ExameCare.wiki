@@ -2,35 +2,35 @@
 
 ## 1. Atributos de qualidade
 
-Os principais atributos de qualidade considerados para o ExameCare sao:
+Os principais atributos de qualidade considerados para o ExameCare são:
 
 - Funcionalidade
 - Usabilidade
 - Acessibilidade
 - Desempenho
-- Seguranca
+- Segurança
 - Manutenibilidade
 - Confiabilidade dos dados
 
 ## 2. Metas de qualidade
 
-- Funcionalidade: fluxos principais de cadastro, login, recuperacao de senha, idosos, exames, resultados, consultas, perfil e notificacoes devem funcionar sem erros impeditivos.
-- Usabilidade: o usuario deve conseguir cadastrar um idoso e registrar um exame ou consulta com poucos passos.
-- Acessibilidade: a interface deve ter labels, foco visivel, contraste adequado e tamanho de fonte ajustavel.
-- Desempenho: acoes comuns devem responder em ate 2 segundos em ambiente local adequado.
-- Seguranca: rotas internas devem exigir JWT, senhas devem usar hash bcrypt e dados sensiveis devem trafegar por HTTPS em producao.
-- Manutenibilidade: front-end, API e schema devem seguir organizacao por modulos.
+- Funcionalidade: fluxos principais de cadastro, login, recuperaçao de senha, idosos, exames, resultados, consultas, perfil e notificações devem funcionar sem erros impeditivos.
+- Usabilidade: o usuário deve conseguir cadastrar um idoso e registrar um exame ou consulta com poucos passos.
+- Acessibilidade: a interface deve ter labels, foco visível, contraste adequado e tamanho de fonte ajustável.
+- Desempenho: ações comuns devem responder em até 2 segundos em ambiente local adequado.
+- Segurança: rotas internas devem exigir JWT, senhas devem usar hash bcrypt e dados sensíveis devem trafegar por HTTPS em produção.
+- Manutenibilidade: front-end, API e schema devem seguir organização por módulos.
 
-## 3. Metricas
+## 3. Métricas
 
-- Execucao do checklist do Plano de Testes.
+- Execução do checklist do Plano de Testes.
 - Build do front-end com `npm run build -w apps/web`.
 - Build da API com `npm run build -w apps/api`.
-- Validacao do Prisma com `npm run prisma:generate` e migracoes aplicadas.
-- Conferencia visual em desktop e mobile.
-- Revisao de regras de negocio contra a Wiki.
+- Validação do Prisma com `npm run prisma:generate` e migrações aplicadas.
+- Conferência visual em desktop e mobile.
+- Revisão de regras de negócio contra a Wiki.
 
-## 4. Ferramentas de medicao
+## 4. Ferramentas de medição
 
 - Navegador Chrome ou Edge.
 - Ferramentas de desenvolvedor do navegador.
@@ -41,20 +41,20 @@ Os principais atributos de qualidade considerados para o ExameCare sao:
 
 ## 5. Controles implementados
 
-- Autenticacao JWT.
+- Autenticação JWT.
 - Hash de senha com bcrypt.
 - Consentimento LGPD no cadastro.
-- Recuperacao de senha por token temporario.
+- Recuperação de senha por token temporário.
 - Banco relacional com Prisma.
-- Configuracao de HTTPS para producao.
+- Configuração de HTTPS para produção.
 - Web Push com VAPID.
 
 ## 6. Pontos pendentes
 
 - Testes automatizados.
-- Auditoria completa em banco para acoes criticas.
+- Auditoria completa em banco para ações críticas.
 - Swagger/OpenAPI.
-- Jobs automaticos para lembretes de 5 dias e 1 dia.
-- Politicas completas de LGPD, como exportacao, portabilidade e exclusao definitiva por solicitacao.
+- Jobs automáticos para lembretes de 5 dias e 1 dia.
+- Políticas completas de LGPD, como exportação, portabilidade e exclusão definitiva por solicitação.
 
-**Ultima atualizacao:** 29 de maio de 2026.
+**Última atualização:** 29 de maio de 2026.
