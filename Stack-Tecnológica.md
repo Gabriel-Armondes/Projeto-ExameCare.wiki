@@ -1,8 +1,8 @@
-# Stack Tecnologica
+# Stack Tecnológica
 
 ## Stack atual
 
-O ExameCare evoluiu de um MVP estatico para uma aplicacao web com front-end, API REST e banco relacional.
+O ExameCare evoluiu de um MVP estático para uma aplicação web com front-end, API REST e banco relacional.
 
 ### Front-end
 
@@ -10,10 +10,10 @@ O ExameCare evoluiu de um MVP estatico para uma aplicacao web com front-end, API
 - Vite
 - JavaScript com JSX
 - CSS responsivo
-- Service Worker para notificacoes push
-- `localStorage` apenas para preferencias e dados demonstrativos de interface
+- Service Worker para notificações push
+- `localStorage` apenas para preferências e dados demonstrativos de interface
 
-Diretorio principal:
+Diretório principal:
 
 ```text
 apps/web
@@ -23,12 +23,12 @@ apps/web
 
 - NestJS
 - API REST JSON
-- JWT para autenticacao
+- JWT para autenticação
 - bcrypt para hash de senha
-- Nodemailer para recuperacao de senha por e-mail
-- Web Push com VAPID para notificacoes reais
+- Nodemailer para recuperação de senha por e-mail
+- Web Push com VAPID para notificações reais
 
-Diretorio principal:
+Diretório principal:
 
 ```text
 apps/api
@@ -37,7 +37,7 @@ apps/api
 ### Banco de dados
 
 - Prisma ORM
-- PostgreSQL por padrao
+- PostgreSQL por padrão
 - MySQL como alternativa mediante troca do provider no Prisma
 
 Arquivos principais:
@@ -49,19 +49,19 @@ prisma/schema.prisma
 
 ## Recursos implementados
 
-- Cadastro e login de responsavel.
-- Recuperacao de senha por link enviado ao e-mail cadastrado.
-- Cadastro e selecao de idosos.
+- Cadastro e login de responsável.
+- Recuperação de senha por link enviado ao e-mail cadastrado.
+- Cadastro e seleção de idosos.
 - Agendamento e acompanhamento de exames.
 - Registro de resultados de exames.
-- Modulo de consultas.
-- Perfil personalizavel.
-- Contador de notificacoes por pessoa selecionada.
-- Notificacoes push reais no navegador com VAPID.
+- Módulo de consultas.
+- Perfil personalizável.
+- Contador de notificações por pessoa selecionada.
+- Notificações push reais no navegador com VAPID.
 
 ## Como executar
 
-Instale dependencias:
+Instale dependências:
 
 ```bash
 npm install
@@ -73,7 +73,7 @@ Configure ambiente:
 copy .env.example .env
 ```
 
-Execute migracoes:
+Execute migrações:
 
 ```bash
 npm run prisma:migrate
@@ -85,11 +85,11 @@ Inicie front-end e API:
 npm run dev
 ```
 
-URLs padrao:
+URLs padrão:
 
 ```text
 Front-end: http://localhost:5173
 API: http://localhost:3000/api
 ```
 
-**Ultima atualizacao:** 29 de maio de 2026.
+**Última atualização:** 29 de maio de 2026.
