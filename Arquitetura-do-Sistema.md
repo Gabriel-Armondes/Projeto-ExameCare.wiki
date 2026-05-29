@@ -1,8 +1,8 @@
 # Arquitetura do Sistema
 
-## Visao geral
+## Visão geral
 
-O ExameCare usa uma arquitetura em camadas, com front-end React/Vite, API REST em NestJS e persistencia relacional via Prisma.
+O ExameCare usa uma arquitetura em camadas, com front-end React/Vite, API REST em NestJS e persistência relacional via Prisma.
 
 ```text
 Navegador
@@ -20,7 +20,7 @@ PostgreSQL / MySQL
 
 ### Front-end
 
-Diretorio:
+Diretório:
 
 ```text
 apps/web
@@ -28,16 +28,16 @@ apps/web
 
 Responsabilidades:
 
-- Renderizar telas de login, cadastro e recuperacao de senha.
+- Renderizar telas de login, cadastro e recuperação de senha.
 - Exibir painel de exames, resultados, consultas, idosos e perfil.
-- Permitir personalizacao de perfil.
-- Registrar service worker para notificacoes push.
-- Enviar inscricao push para a API.
-- Exibir contador de notificacoes por pessoa selecionada.
+- Permitir personalização de perfil.
+- Registrar service worker para notificações push.
+- Enviar inscrição push para a API.
+- Exibir contador de notificações por pessoa selecionada.
 
 ### API REST
 
-Diretorio:
+Diretório:
 
 ```text
 apps/api
@@ -45,17 +45,17 @@ apps/api
 
 Responsabilidades:
 
-- Cadastro e login de usuarios.
+- Cadastro e login de usuários.
 - Hash de senha com bcrypt.
-- Emissao de JWT.
-- Recuperacao de senha por token.
+- Emissão de JWT.
+- Recuperação de senha por token.
 - CRUD base de pacientes, exames e consultas.
-- Upload/logica de resultado de exame.
-- Registro e teste de notificacoes push.
+- Upload/lógica de resultado de exame.
+- Registro e teste de notificações push.
 
 ### Banco relacional
 
-Diretorio:
+Diretório:
 
 ```text
 prisma
@@ -70,37 +70,37 @@ Principais entidades:
 - `PushSubscription`
 - `AuthToken`
 
-## Fluxo de autenticacao
+## Fluxo de autenticação
 
 1. O familiar cria uma conta e aceita o consentimento LGPD.
 2. A API salva a senha com hash bcrypt.
 3. A API retorna um JWT.
-4. O front-end salva a sessao localmente.
+4. O front-end salva a sessão localmente.
 5. Rotas protegidas usam `Authorization: Bearer <token>`.
 
-## Fluxo de recuperacao de senha
+## Fluxo de recuperação de senha
 
-1. O usuario informa o e-mail.
-2. A API cria um token temporario.
-3. A API envia e-mail via SMTP ou imprime o link no terminal quando SMTP nao esta configurado.
-4. O usuario acessa o link `?resetToken=...`.
+1. O usuário informa o e-mail.
+2. A API cria um token temporário.
+3. A API envia e-mail via SMTP ou imprime o link no terminal quando SMTP não esta configurado.
+4. O usuário acessa o link `?resetToken=...`.
 5. O front-end exibe a tela de nova senha.
 6. A API troca a senha e invalida o token.
 
-## Fluxo de notificacoes push
+## Fluxo de notificações push
 
-1. O usuario clica em ativar notificacoes.
-2. O navegador solicita permissao.
-3. O service worker e registrado.
-4. O navegador cria uma inscricao push usando `VITE_VAPID_PUBLIC_KEY`.
-5. A inscricao e enviada para `/api/notifications/subscribe`.
-6. A API salva a inscricao e pode enviar notificacoes via Web Push.
+1. O usuário clica em ativar notificações.
+2. O navegador solicita permissão.
+3. O service worker é registrado.
+4. O navegador cria uma inscrição push usando `VITE_VAPID_PUBLIC_KEY`.
+5. A inscrição é enviada para `/api/notifications/subscribe`.
+6. A API salva a inscrição e pode enviar notificações via Web Push.
 
-## Limitacoes atuais
+## Limitações atuais
 
 - Algumas telas ainda usam dados demonstrativos locais para pacientes, exames e consultas.
-- Nao ha Swagger/OpenAPI configurado.
-- Nao ha jobs agendados para envio automatico de lembretes em 5 dias e 1 dia.
-- Nao ha modulo separado para clinicas/laboratorios.
+- Nao há Swagger/OpenAPI configurado.
+- Nao há jobs agendados para envio automatico de lembretes em 5 dias e 1 dia.
+- Nao há modulo separado para clinicas/laboratorios.
 
-**Ultima atualizacao:** 29 de maio de 2026.
+**Última atualização:** 29 de maio de 2026.
